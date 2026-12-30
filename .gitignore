@@ -1,0 +1,50 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials-*.json
+client_secret*.json
+token.json
+tokens.json
+secrets/
+private/
+*.local.json
+config.local.*
+
+# n8n data and local state
+.n8n/
+n8n-data/
+database.sqlite
+database.sqlite-*
+binaryData/
+execution-data/
+executions/
+logs/
+*.log
+
+# Private email exports and test payloads
+real-emails/
+private-fixtures/
+*.eml
+*.mbox
+*.msg
+private-screenshots/
+unsanitized-workflows/
+
+# Tooling and OS files
+node_modules/
+dist/
+coverage/
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
