@@ -5,9 +5,9 @@
 
 Important emails sometimes end up in spam. An interview invitation, recruitment assessment, business enquiry or official notice can be missed even when someone checks their inbox regularly. LegiMail is a self-hosted automation designed to help users notice potentially legitimate messages without replacing Gmail's security controls.
 
-![alt text](image.png)
+![alt text](<screenshots/LegiMail - Gmail Spam Classification.png>)
 
-![alt text](image-1.png)
+![alt text](<screenshots/LegiMail - Notification Dispatcher.png>)
 
 ## Features
 
